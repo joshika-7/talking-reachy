@@ -1,0 +1,1 @@
+# talking_reachy - A ReachyMini application
